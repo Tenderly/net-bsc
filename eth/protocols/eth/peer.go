@@ -26,13 +26,13 @@ import (
 	"time"
 
 	mapset "github.com/deckarep/golang-set/v2"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/p2p"
-	"github.com/ethereum/go-ethereum/p2p/enode"
-	"github.com/ethereum/go-ethereum/p2p/tracker"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/p2p"
+	"github.com/tenderly/net-bsc/p2p/enode"
+	"github.com/tenderly/net-bsc/p2p/tracker"
+	"github.com/tenderly/net-bsc/params"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 const (

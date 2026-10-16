@@ -24,10 +24,10 @@ import (
 	"math/big"
 	"slices"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto/kzg4844"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/crypto/kzg4844"
+	"github.com/tenderly/net-bsc/params"
+	"github.com/tenderly/net-bsc/rlp"
 	"github.com/holiman/uint256"
 )
 
@@ -71,7 +71,7 @@ type BlobTx struct {
 type BlobTxSidecar struct {
 	// NOTE(BSC): PeerDAS support (EIP-7594) is disabled.
 	// Only sidecar Version = 0 (EIP-4844 legacy proofs) is supported for now.
-	// See upstream PR: https://github.com/ethereum/go-ethereum/pull/31791
+	// See upstream PR: https://github.com/tenderly/net-bsc/pull/31791
 	Version     byte                 `json:"version" rlp:"-"` // Sidecar version
 	Blobs       []kzg4844.Blob       `json:"blobs"`           // Blobs needed by the blob pool
 	Commitments []kzg4844.Commitment `json:"commitments"`     // Commitments needed by the blob pool

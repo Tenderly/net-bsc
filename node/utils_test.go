@@ -20,8 +20,8 @@
 package node
 
 import (
-	"github.com/ethereum/go-ethereum/p2p"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc/p2p"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 // NoopLifecycle is a trivial implementation of the Service interface.

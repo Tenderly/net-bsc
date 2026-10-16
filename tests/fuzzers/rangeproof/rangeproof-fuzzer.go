@@ -23,11 +23,11 @@ import (
 	"io"
 	"slices"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/ethdb/memorydb"
-	"github.com/ethereum/go-ethereum/trie"
-	"github.com/ethereum/go-ethereum/triedb"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/ethdb/memorydb"
+	"github.com/tenderly/net-bsc/trie"
+	"github.com/tenderly/net-bsc/triedb"
 )
 
 type kv struct {

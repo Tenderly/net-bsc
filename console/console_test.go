@@ -25,14 +25,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/console/prompt"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/eth"
-	"github.com/ethereum/go-ethereum/eth/ethconfig"
-	"github.com/ethereum/go-ethereum/internal/jsre"
-	"github.com/ethereum/go-ethereum/miner/minerconfig"
-	"github.com/ethereum/go-ethereum/node"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/console/prompt"
+	"github.com/tenderly/net-bsc/core"
+	"github.com/tenderly/net-bsc/eth"
+	"github.com/tenderly/net-bsc/eth/ethconfig"
+	"github.com/tenderly/net-bsc/internal/jsre"
+	"github.com/tenderly/net-bsc/miner/minerconfig"
+	"github.com/tenderly/net-bsc/node"
 )
 
 const (

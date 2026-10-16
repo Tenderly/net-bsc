@@ -35,16 +35,16 @@ import (
 	"github.com/prysmaticlabs/prysm/v5/validator/keymanager"
 	keystorev4 "github.com/wealdtech/go-eth2-wallet-encryptor-keystorev4"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/consensus"
-	"github.com/ethereum/go-ethereum/consensus/ethash"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/eth/downloader"
-	"github.com/ethereum/go-ethereum/event"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/consensus"
+	"github.com/tenderly/net-bsc/consensus/ethash"
+	"github.com/tenderly/net-bsc/core"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/eth/downloader"
+	"github.com/tenderly/net-bsc/event"
+	"github.com/tenderly/net-bsc/params"
 )
 
 var (

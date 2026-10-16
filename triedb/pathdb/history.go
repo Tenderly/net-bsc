@@ -21,10 +21,10 @@ import (
 	"fmt"
 	"iter"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/log"
 )
 
 // historyType represents the category of historical data.

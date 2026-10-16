@@ -21,8 +21,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common/gopool"
-	"github.com/ethereum/go-ethereum/common/mclock"
+	"github.com/tenderly/net-bsc/common/gopool"
+	"github.com/tenderly/net-bsc/common/mclock"
 )
 
 // Subscription represents a stream of events. The carrier of the events is typically a

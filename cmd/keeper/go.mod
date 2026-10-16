@@ -1,10 +1,10 @@
-module github.com/ethereum/go-ethereum/cmd/keeper
+module github.com/tenderly/net-bsc/cmd/keeper
 
 go 1.25.0
 
 require (
 	github.com/ProjectZKM/Ziren/crates/go-runtime/zkvm_runtime v0.0.0-20251001021608-1fe7b43fc4d6
-	github.com/ethereum/go-ethereum v1.15.0
+	github.com/tenderly/net-bsc v1.15.0
 )
 
 require (
@@ -90,7 +90,7 @@ require (
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
 
-replace github.com/ethereum/go-ethereum => ../../
+replace github.com/tenderly/net-bsc => ../../
 
 replace (
 	github.com/cometbft/cometbft => github.com/bnb-chain/greenfield-cometbft v1.3.2

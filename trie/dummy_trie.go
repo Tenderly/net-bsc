@@ -17,11 +17,11 @@
 package trie
 
 import (
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/trie/trienode"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/trie/trienode"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-bsc/common"
 )
 
 type EmptyTrie struct{}

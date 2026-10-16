@@ -23,9 +23,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/ethereum/go-ethereum/accounts"
-	"github.com/ethereum/go-ethereum/event"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/accounts"
+	"github.com/tenderly/net-bsc/event"
+	"github.com/tenderly/net-bsc/log"
 	"github.com/ethereum/hid"
 )
 

@@ -17,8 +17,8 @@
 package runtime
 
 import (
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/vm"
+	"github.com/tenderly/net-bsc/core"
+	"github.com/tenderly/net-bsc/core/vm"
 	"github.com/holiman/uint256"
 )
 

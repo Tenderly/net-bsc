@@ -59,11 +59,11 @@ import (
 	"io"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/internal/era"
-	"github.com/ethereum/go-ethereum/internal/era/e2store"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/internal/era"
+	"github.com/tenderly/net-bsc/internal/era/e2store"
+	"github.com/tenderly/net-bsc/rlp"
 	"github.com/golang/snappy"
 )
 

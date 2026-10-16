@@ -25,12 +25,12 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/ethereum/go-ethereum"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/core/types"
-	buildertypes "github.com/ethereum/go-ethereum/core/types/builder"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/hexutil"
+	"github.com/tenderly/net-bsc/core/types"
+	buildertypes "github.com/tenderly/net-bsc/core/types/builder"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 // Client defines typed wrappers for the Ethereum RPC API.

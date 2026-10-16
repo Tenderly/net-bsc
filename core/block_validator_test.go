@@ -22,15 +22,15 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/consensus"
-	"github.com/ethereum/go-ethereum/consensus/beacon"
-	"github.com/ethereum/go-ethereum/consensus/clique"
-	"github.com/ethereum/go-ethereum/consensus/ethash"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/consensus"
+	"github.com/tenderly/net-bsc/consensus/beacon"
+	"github.com/tenderly/net-bsc/consensus/clique"
+	"github.com/tenderly/net-bsc/consensus/ethash"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/params"
 )
 
 // Tests that simple header verification works, for both good and bad blocks.

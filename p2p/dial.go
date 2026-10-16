@@ -29,12 +29,12 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common/gopool"
-	"github.com/ethereum/go-ethereum/common/mclock"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/p2p/enode"
-	"github.com/ethereum/go-ethereum/p2p/enr"
-	"github.com/ethereum/go-ethereum/p2p/netutil"
+	"github.com/tenderly/net-bsc/common/gopool"
+	"github.com/tenderly/net-bsc/common/mclock"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/p2p/enode"
+	"github.com/tenderly/net-bsc/p2p/enr"
+	"github.com/tenderly/net-bsc/p2p/netutil"
 )
 
 const (

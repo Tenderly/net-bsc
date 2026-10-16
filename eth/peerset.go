@@ -23,14 +23,14 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/eth/protocols/bsc"
-	"github.com/ethereum/go-ethereum/eth/protocols/eth"
-	"github.com/ethereum/go-ethereum/eth/protocols/snap"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/metrics"
-	"github.com/ethereum/go-ethereum/p2p"
-	"github.com/ethereum/go-ethereum/p2p/enode"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/eth/protocols/bsc"
+	"github.com/tenderly/net-bsc/eth/protocols/eth"
+	"github.com/tenderly/net-bsc/eth/protocols/snap"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/metrics"
+	"github.com/tenderly/net-bsc/p2p"
+	"github.com/tenderly/net-bsc/p2p/enode"
 )
 
 var (

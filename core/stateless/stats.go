@@ -24,10 +24,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/metrics"
-	"github.com/ethereum/go-ethereum/trie"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/metrics"
+	"github.com/tenderly/net-bsc/trie"
 )
 
 var accountTrieLeavesAtDepth [16]*metrics.Counter

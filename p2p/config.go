@@ -21,12 +21,12 @@ import (
 	"encoding"
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/mclock"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/p2p/enode"
-	"github.com/ethereum/go-ethereum/p2p/nat"
-	"github.com/ethereum/go-ethereum/p2p/netutil"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/mclock"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/p2p/enode"
+	"github.com/tenderly/net-bsc/p2p/nat"
+	"github.com/tenderly/net-bsc/p2p/netutil"
 )
 
 //go:generate go run github.com/fjl/gencodec -type Config -field-override configMarshaling -formats toml -out config_toml.go

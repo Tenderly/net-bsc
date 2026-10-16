@@ -23,12 +23,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/consensus"
-	"github.com/ethereum/go-ethereum/consensus/ethash"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/triedb"
+	"github.com/tenderly/net-bsc/consensus"
+	"github.com/tenderly/net-bsc/consensus/ethash"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/params"
+	"github.com/tenderly/net-bsc/triedb"
 )
 
 func verifyUnbrokenCanonchain(hc *HeaderChain) error {

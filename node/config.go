@@ -25,11 +25,11 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/p2p"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/p2p"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 const (

@@ -17,10 +17,10 @@
 package vm
 
 import (
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/lru"
-	"github.com/ethereum/go-ethereum/core/tracing"
-	"github.com/ethereum/go-ethereum/metrics"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/lru"
+	"github.com/tenderly/net-bsc/core/tracing"
+	"github.com/tenderly/net-bsc/metrics"
 	"github.com/holiman/uint256"
 )
 

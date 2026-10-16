@@ -25,17 +25,17 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/accounts/abi"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/consensus/ethash"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/filtermaps"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rpc"
-	"github.com/ethereum/go-ethereum/triedb"
+	"github.com/tenderly/net-bsc/accounts/abi"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/consensus/ethash"
+	"github.com/tenderly/net-bsc/core"
+	"github.com/tenderly/net-bsc/core/filtermaps"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/params"
+	"github.com/tenderly/net-bsc/rpc"
+	"github.com/tenderly/net-bsc/triedb"
 )
 
 func makeReceipt(addr common.Address) *types.Receipt {

@@ -25,9 +25,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common/gopool"
+	"github.com/tenderly/net-bsc/common/gopool"
 
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/log"
 	natpmp "github.com/jackpal/go-nat-pmp"
 )
 

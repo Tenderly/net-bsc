@@ -22,11 +22,11 @@ import (
 	"os"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/eth/protocols/eth"
-	"github.com/ethereum/go-ethereum/internal/utesting"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/eth/protocols/eth"
+	"github.com/tenderly/net-bsc/internal/utesting"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 // sendTxs sends the given transactions to the node and

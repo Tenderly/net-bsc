@@ -19,10 +19,10 @@ package eth
 import (
 	"net"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/eth/protocols/bsc"
-	"github.com/ethereum/go-ethereum/eth/protocols/eth"
-	"github.com/ethereum/go-ethereum/eth/protocols/snap"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/eth/protocols/bsc"
+	"github.com/tenderly/net-bsc/eth/protocols/eth"
+	"github.com/tenderly/net-bsc/eth/protocols/snap"
 )
 
 // ethPeerInfo represents a short summary of the `eth` sub-protocol metadata known

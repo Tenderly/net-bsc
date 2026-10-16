@@ -8,11 +8,11 @@ import (
 
 	"github.com/consensys/gnark-crypto/ecc/bls12-381/fr"
 	gokzg4844 "github.com/crate-crypto/go-eth-kzg"
-	"github.com/ethereum/go-ethereum/core/types"
-	buildertypes "github.com/ethereum/go-ethereum/core/types/builder"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/crypto/kzg4844"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/core/types"
+	buildertypes "github.com/tenderly/net-bsc/core/types/builder"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/crypto/kzg4844"
+	"github.com/tenderly/net-bsc/params"
 	"github.com/holiman/uint256"
 )
 

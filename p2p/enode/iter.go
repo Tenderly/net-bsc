@@ -21,7 +21,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common/gopool"
+	"github.com/tenderly/net-bsc/common/gopool"
 )
 
 // Iterator represents a sequence of nodes. The Next method moves to the next node in the

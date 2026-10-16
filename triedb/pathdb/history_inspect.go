@@ -20,10 +20,10 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/log"
 )
 
 // HistoryStats wraps the history inspection statistics.

@@ -24,7 +24,7 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-bsc/common"
 )
 
 type nodeFlushFn func(path []byte, hash common.Hash, serialized []byte)

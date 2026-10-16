@@ -24,13 +24,13 @@ import (
 	"slices"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/filtermaps"
-	"github.com/ethereum/go-ethereum/core/history"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core"
+	"github.com/tenderly/net-bsc/core/filtermaps"
+	"github.com/tenderly/net-bsc/core/history"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 // Filter can be used to retrieve and filter logs.

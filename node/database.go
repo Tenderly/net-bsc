@@ -19,11 +19,11 @@ package node
 import (
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/ethdb/leveldb"
-	"github.com/ethereum/go-ethereum/ethdb/pebble"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/ethdb/leveldb"
+	"github.com/tenderly/net-bsc/ethdb/pebble"
+	"github.com/tenderly/net-bsc/log"
 )
 
 // DatabaseOptions contains the options to apply when opening a database.

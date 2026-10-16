@@ -25,11 +25,11 @@ import (
 	"regexp"
 	"slices"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/tests"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/tests"
 	"github.com/urfave/cli/v2"
 )
 

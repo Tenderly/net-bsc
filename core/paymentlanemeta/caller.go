@@ -4,12 +4,12 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/paymentlane"
-	"github.com/ethereum/go-ethereum/core/state"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/core/vm"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/paymentlane"
+	"github.com/tenderly/net-bsc/core/state"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/core/vm"
+	"github.com/tenderly/net-bsc/params"
 	"github.com/holiman/uint256"
 )
 

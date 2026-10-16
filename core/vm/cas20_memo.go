@@ -1,6 +1,6 @@
 package vm
 
-import "github.com/ethereum/go-ethereum/common"
+import "github.com/tenderly/net-bsc/common"
 
 // A memo is a 32-byte hash, which says nothing about how the payload behind it
 // is encoded. These two entry points let a transfer declare the format its

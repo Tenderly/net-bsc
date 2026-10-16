@@ -24,11 +24,11 @@ import (
 	"math/big"
 	"os"
 
-	"github.com/ethereum/go-ethereum/accounts"
-	"github.com/ethereum/go-ethereum/accounts/keystore"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/math"
-	"github.com/ethereum/go-ethereum/crypto"
+	"github.com/tenderly/net-bsc/accounts"
+	"github.com/tenderly/net-bsc/accounts/keystore"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/math"
+	"github.com/tenderly/net-bsc/crypto"
 )
 
 // UIServerAPI implements methods Clef provides for a UI to query, in the bidirectional communication

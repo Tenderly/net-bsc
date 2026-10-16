@@ -4,13 +4,13 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/consensus"
-	"github.com/ethereum/go-ethereum/core/paymentlane"
-	"github.com/ethereum/go-ethereum/core/paymentlanemeta"
-	"github.com/ethereum/go-ethereum/core/state"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/metrics"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/consensus"
+	"github.com/tenderly/net-bsc/core/paymentlane"
+	"github.com/tenderly/net-bsc/core/paymentlanemeta"
+	"github.com/tenderly/net-bsc/core/state"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/metrics"
+	"github.com/tenderly/net-bsc/params"
 )
 
 // Reported from the import path, the only one every node type shares.

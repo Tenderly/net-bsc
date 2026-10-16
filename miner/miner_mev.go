@@ -7,13 +7,13 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/consensus/parlia"
-	"github.com/ethereum/go-ethereum/core/txpool"
-	"github.com/ethereum/go-ethereum/core/types"
-	buildertypes "github.com/ethereum/go-ethereum/core/types/builder"
-	"github.com/ethereum/go-ethereum/internal/version"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/consensus/parlia"
+	"github.com/tenderly/net-bsc/core/txpool"
+	"github.com/tenderly/net-bsc/core/types"
+	buildertypes "github.com/tenderly/net-bsc/core/types/builder"
+	"github.com/tenderly/net-bsc/internal/version"
+	"github.com/tenderly/net-bsc/log"
 )
 
 const (

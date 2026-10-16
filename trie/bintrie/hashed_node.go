@@ -16,7 +16,7 @@
 
 package bintrie
 
-import "github.com/ethereum/go-ethereum/common"
+import "github.com/tenderly/net-bsc/common"
 
 // HashedNode is an unresolved node — only its hash is known.
 type HashedNode common.Hash

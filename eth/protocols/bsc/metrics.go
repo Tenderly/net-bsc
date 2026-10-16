@@ -17,7 +17,7 @@
 package bsc
 
 import (
-	metrics "github.com/ethereum/go-ethereum/metrics"
+	metrics "github.com/tenderly/net-bsc/metrics"
 )
 
 var (

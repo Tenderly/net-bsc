@@ -13,9 +13,9 @@ import (
 	"github.com/prysmaticlabs/prysm/v5/validator/accounts/wallet"
 	"github.com/prysmaticlabs/prysm/v5/validator/keymanager"
 
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/metrics"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/metrics"
 )
 
 const (

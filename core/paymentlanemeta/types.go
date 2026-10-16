@@ -1,8 +1,8 @@
 package paymentlanemeta
 
 import (
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/paymentlane"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/paymentlane"
 )
 
 const pageSize uint64 = 128

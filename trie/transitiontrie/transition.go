@@ -19,12 +19,12 @@ package transitiontrie
 import (
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/trie"
-	"github.com/ethereum/go-ethereum/trie/bintrie"
-	"github.com/ethereum/go-ethereum/trie/trienode"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/trie"
+	"github.com/tenderly/net-bsc/trie/bintrie"
+	"github.com/tenderly/net-bsc/trie/trienode"
 )
 
 // TransitionTrie is a trie that implements a façade design pattern, presenting

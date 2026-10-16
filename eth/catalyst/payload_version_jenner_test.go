@@ -3,9 +3,9 @@ package catalyst
 import (
 	"testing"
 
-	"github.com/ethereum/go-ethereum/beacon/engine"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/params/forks"
+	"github.com/tenderly/net-bsc/beacon/engine"
+	"github.com/tenderly/net-bsc/params"
+	"github.com/tenderly/net-bsc/params/forks"
 )
 
 // TestPayloadVersionJenner pins down that payloadVersion handles the Jenner

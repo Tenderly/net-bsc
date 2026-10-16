@@ -5,7 +5,7 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/params/forks"
+	"github.com/tenderly/net-bsc/params/forks"
 )
 
 // testJennerTime is an arbitrary activation time used by the Jenner tests. It

@@ -4,9 +4,9 @@ import (
 	"math/rand"
 	"time"
 
-	cmath "github.com/ethereum/go-ethereum/common/math"
-	"github.com/ethereum/go-ethereum/consensus"
-	"github.com/ethereum/go-ethereum/core/types"
+	cmath "github.com/tenderly/net-bsc/common/math"
+	"github.com/tenderly/net-bsc/consensus"
+	"github.com/tenderly/net-bsc/core/types"
 )
 
 const (

@@ -1,6 +1,6 @@
 package vm
 
-import "github.com/ethereum/go-ethereum/common"
+import "github.com/tenderly/net-bsc/common"
 
 // BEP-702 3.13: an immutable currency() and decimals fixed at 6.
 

@@ -19,9 +19,9 @@ package native
 import (
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/tracing"
-	"github.com/ethereum/go-ethereum/eth/tracers"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/tracing"
+	"github.com/tenderly/net-bsc/eth/tracers"
 )
 
 // TestMuxForwardsV2StateHooks verifies that the mux tracer fans out the V2

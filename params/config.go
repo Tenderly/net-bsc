@@ -22,8 +22,8 @@ import (
 	"math"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/params/forks"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/params/forks"
 )
 
 // Genesis hashes to enforce below configs on.

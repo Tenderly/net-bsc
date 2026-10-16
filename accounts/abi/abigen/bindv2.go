@@ -28,7 +28,7 @@ import (
 	"text/template"
 	"unicode"
 
-	"github.com/ethereum/go-ethereum/accounts/abi"
+	"github.com/tenderly/net-bsc/accounts/abi"
 )
 
 // underlyingBindType returns a string representation of the Go type

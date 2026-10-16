@@ -3,7 +3,7 @@ package rawdb
 import (
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/ethdb"
+	"github.com/tenderly/net-bsc/ethdb"
 )
 
 // The fields below define the low level database schema prefixing.

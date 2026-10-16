@@ -16,7 +16,7 @@
 
 package catalyst
 
-import "github.com/ethereum/go-ethereum/metrics"
+import "github.com/tenderly/net-bsc/metrics"
 
 var (
 	// Number of blobs requested via getBlobsV2

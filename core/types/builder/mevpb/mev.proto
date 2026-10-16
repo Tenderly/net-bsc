@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package mev.v1;
 
-option go_package = "github.com/ethereum/go-ethereum/core/types/builder/mevpb;mevpb";
+option go_package = "github.com/tenderly/net-bsc/core/types/builder/mevpb;mevpb";
 
 // BidBlockService accepts BEP-675 BidBlock submissions over gRPC.
 // Other MEV APIs remain on JSON-RPC.

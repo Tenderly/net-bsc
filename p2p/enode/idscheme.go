@@ -21,11 +21,11 @@ import (
 	"errors"
 	"io"
 
-	"github.com/ethereum/go-ethereum/common/math"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/crypto/keccak"
-	"github.com/ethereum/go-ethereum/p2p/enr"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/common/math"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/crypto/keccak"
+	"github.com/tenderly/net-bsc/p2p/enr"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 // ValidSchemes is a List of known secure identity schemes.

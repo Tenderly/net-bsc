@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/ethereum/go-ethereum/common/lru"
+	"github.com/tenderly/net-bsc/common/lru"
 	"golang.org/x/time/rate"
 )
 

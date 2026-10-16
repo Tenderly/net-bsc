@@ -19,15 +19,15 @@ package state
 import (
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/trie"
-	"github.com/ethereum/go-ethereum/trie/bintrie"
-	"github.com/ethereum/go-ethereum/trie/transitiontrie"
-	"github.com/ethereum/go-ethereum/trie/trienode"
-	"github.com/ethereum/go-ethereum/triedb"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/trie"
+	"github.com/tenderly/net-bsc/trie/bintrie"
+	"github.com/tenderly/net-bsc/trie/transitiontrie"
+	"github.com/tenderly/net-bsc/trie/trienode"
+	"github.com/tenderly/net-bsc/triedb"
 )
 
 // DatabaseType represents the type of trie backing the state database.
