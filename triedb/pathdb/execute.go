@@ -20,13 +20,13 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/rlp"
-	"github.com/ethereum/go-ethereum/trie"
-	"github.com/ethereum/go-ethereum/trie/trienode"
-	"github.com/ethereum/go-ethereum/triedb/database"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/rlp"
+	"github.com/tenderly/net-bsc/trie"
+	"github.com/tenderly/net-bsc/trie/trienode"
+	"github.com/tenderly/net-bsc/triedb/database"
 )
 
 // context wraps all fields for executing state diffs.

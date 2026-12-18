@@ -19,10 +19,10 @@ package snap
 import (
 	"bytes"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/trie"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/trie"
 )
 
 // genTrie interface is used by the snap syncer to generate merkle tree nodes

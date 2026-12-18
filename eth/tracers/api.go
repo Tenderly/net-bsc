@@ -28,25 +28,25 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/gopool"
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/consensus"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/core/state"
-	"github.com/ethereum/go-ethereum/core/systemcontracts"
-	"github.com/ethereum/go-ethereum/core/tracing"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/core/vm"
-	"github.com/ethereum/go-ethereum/eth/tracers/logger"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/internal/ethapi"
-	"github.com/ethereum/go-ethereum/internal/ethapi/override"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rlp"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/gopool"
+	"github.com/tenderly/net-bsc/common/hexutil"
+	"github.com/tenderly/net-bsc/consensus"
+	"github.com/tenderly/net-bsc/core"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/core/state"
+	"github.com/tenderly/net-bsc/core/systemcontracts"
+	"github.com/tenderly/net-bsc/core/tracing"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/core/vm"
+	"github.com/tenderly/net-bsc/eth/tracers/logger"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/internal/ethapi"
+	"github.com/tenderly/net-bsc/internal/ethapi/override"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/params"
+	"github.com/tenderly/net-bsc/rlp"
+	"github.com/tenderly/net-bsc/rpc"
 	"github.com/holiman/uint256"
 )
 
@@ -733,7 +733,7 @@ func (api *API) traceBlockParallel(ctx context.Context, block *types.Block, stat
 				// Reconstruct the block context for each transaction
 				// as the GetHash function of BlockContext is not safe for
 				// concurrent use.
-				// See: https://github.com/ethereum/go-ethereum/issues/29114
+				// See: https://github.com/tenderly/net-bsc/issues/29114
 				blockCtx := core.NewEVMBlockContext(block.Header(), api.chainContext(ctx), nil)
 				res, err := api.traceTx(ctx, txs[task.index], msg, txctx, blockCtx, task.statedb, config, task.isSystemTx, nil)
 				if err != nil {

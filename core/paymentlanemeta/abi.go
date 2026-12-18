@@ -6,9 +6,9 @@ import (
 	"math/big"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/accounts/abi"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/paymentlane"
+	"github.com/tenderly/net-bsc/accounts/abi"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/paymentlane"
 )
 
 const (

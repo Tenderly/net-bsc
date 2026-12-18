@@ -26,12 +26,12 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/bitutil"
-	"github.com/ethereum/go-ethereum/common/gopool"
-	"github.com/ethereum/go-ethereum/metrics"
-	"github.com/ethereum/go-ethereum/p2p/rlpx"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/bitutil"
+	"github.com/tenderly/net-bsc/common/gopool"
+	"github.com/tenderly/net-bsc/metrics"
+	"github.com/tenderly/net-bsc/p2p/rlpx"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 const (

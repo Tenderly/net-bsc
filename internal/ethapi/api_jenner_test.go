@@ -7,17 +7,17 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/consensus/beacon"
-	"github.com/ethereum/go-ethereum/consensus/ethash"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/paymentlane"
-	"github.com/ethereum/go-ethereum/core/systemcontracts/jenner"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/internal/ethapi/override"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/hexutil"
+	"github.com/tenderly/net-bsc/consensus/beacon"
+	"github.com/tenderly/net-bsc/consensus/ethash"
+	"github.com/tenderly/net-bsc/core"
+	"github.com/tenderly/net-bsc/core/paymentlane"
+	"github.com/tenderly/net-bsc/core/systemcontracts/jenner"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/internal/ethapi/override"
+	"github.com/tenderly/net-bsc/params"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 // jennerProbeCode is the runtime code of a probe contract returning 64 bytes:

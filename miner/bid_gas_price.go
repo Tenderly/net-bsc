@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/core/types"
+	"github.com/tenderly/net-bsc/core/types"
 )
 
 var errBidBlockAverageGasPriceTooLow = errors.New("BidBlock average gas price too low")

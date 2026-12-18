@@ -25,14 +25,14 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/gopool"
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/core/history"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/internal/ethapi"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/gopool"
+	"github.com/tenderly/net-bsc/common/hexutil"
+	"github.com/tenderly/net-bsc/core/history"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/internal/ethapi"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 var (

@@ -7,15 +7,15 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/metrics"
+	"github.com/tenderly/net-bsc/metrics"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/gopool"
-	"github.com/ethereum/go-ethereum/consensus"
-	"github.com/ethereum/go-ethereum/consensus/misc/eip4844"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto/kzg4844"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/gopool"
+	"github.com/tenderly/net-bsc/consensus"
+	"github.com/tenderly/net-bsc/consensus/misc/eip4844"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/crypto/kzg4844"
+	"github.com/tenderly/net-bsc/params"
 )
 
 var (

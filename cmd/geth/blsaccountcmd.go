@@ -25,11 +25,11 @@ import (
 	"github.com/urfave/cli/v2"
 	keystorev4 "github.com/wealdtech/go-eth2-wallet-encryptor-keystorev4"
 
-	"github.com/ethereum/go-ethereum/cmd/utils"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/internal/flags"
-	"github.com/ethereum/go-ethereum/signer/core"
+	"github.com/tenderly/net-bsc/cmd/utils"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/internal/flags"
+	"github.com/tenderly/net-bsc/signer/core"
 )
 
 const (

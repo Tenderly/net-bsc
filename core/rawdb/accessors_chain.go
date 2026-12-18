@@ -23,15 +23,15 @@ import (
 	"math/big"
 	"slices"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/consensus/misc/eip4844"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/core/types/bal"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/consensus/misc/eip4844"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/core/types/bal"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/params"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 // ReadCanonicalHash retrieves the hash assigned to a canonical block number.

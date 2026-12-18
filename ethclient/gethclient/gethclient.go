@@ -26,13 +26,13 @@ import (
 	"runtime/debug"
 	"time"
 
-	"github.com/ethereum/go-ethereum"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/eth/tracers"
-	"github.com/ethereum/go-ethereum/p2p"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/hexutil"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/eth/tracers"
+	"github.com/tenderly/net-bsc/p2p"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 // MaxGetProofKeys is the maximum number of keys allowed in a GetProof request

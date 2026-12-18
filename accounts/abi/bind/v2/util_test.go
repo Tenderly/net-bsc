@@ -23,12 +23,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/accounts/abi/bind/v2"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/ethclient/simulated"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/accounts/abi/bind/v2"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/ethclient/simulated"
+	"github.com/tenderly/net-bsc/params"
 )
 
 var waitDeployedTests = map[string]struct {

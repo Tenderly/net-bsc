@@ -15,8 +15,8 @@ import (
 	"math/big"
 	"math/bits"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/log"
 )
 
 // ContractAddress is the PaymentLane system contract, installed by the Jenner fork.

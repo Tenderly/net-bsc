@@ -20,9 +20,9 @@ import (
 	"encoding/json"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/tracing"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/tracing"
+	"github.com/tenderly/net-bsc/params"
 )
 
 // Context contains some contextual infos for a transaction execution that is not

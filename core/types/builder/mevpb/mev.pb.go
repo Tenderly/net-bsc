@@ -141,7 +141,7 @@ const file_core_types_builder_mevpb_mev_proto_rawDesc = "" +
 	"\x10BidBlockResponse\x12\x19\n" +
 	"\bbid_hash\x18\x01 \x01(\fR\abidHash2T\n" +
 	"\x0fBidBlockService\x12A\n" +
-	"\fSendBidBlock\x12\x17.mev.v1.BidBlockRequest\x1a\x18.mev.v1.BidBlockResponseB@Z>github.com/ethereum/go-ethereum/core/types/builder/mevpb;mevpbb\x06proto3"
+	"\fSendBidBlock\x12\x17.mev.v1.BidBlockRequest\x1a\x18.mev.v1.BidBlockResponseB@Z>github.com/tenderly/net-bsc/core/types/builder/mevpb;mevpbb\x06proto3"
 
 var (
 	file_core_types_builder_mevpb_mev_proto_rawDescOnce sync.Once

@@ -7,7 +7,7 @@ import (
 
 	"sync/atomic"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-bsc/common"
 )
 
 // mockPeer is a simplified p2p.Peer for testing purposes

@@ -25,9 +25,9 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/core/rawdb/ancienttest"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/core/rawdb/ancienttest"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/rlp"
 	"github.com/stretchr/testify/require"
 )
 

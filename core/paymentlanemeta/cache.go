@@ -3,9 +3,9 @@ package paymentlanemeta
 import (
 	"sync"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/paymentlane"
-	"github.com/ethereum/go-ethereum/core/state"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/paymentlane"
+	"github.com/tenderly/net-bsc/core/state"
 )
 
 // metaCacheKey's two fields uniquely anchor the payment lane's code and state.

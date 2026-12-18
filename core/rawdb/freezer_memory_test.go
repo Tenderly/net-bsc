@@ -19,8 +19,8 @@ package rawdb
 import (
 	"testing"
 
-	"github.com/ethereum/go-ethereum/core/rawdb/ancienttest"
-	"github.com/ethereum/go-ethereum/ethdb"
+	"github.com/tenderly/net-bsc/core/rawdb/ancienttest"
+	"github.com/tenderly/net-bsc/ethdb"
 )
 
 func TestMemoryFreezer(t *testing.T) {

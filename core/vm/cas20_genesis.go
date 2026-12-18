@@ -1,9 +1,9 @@
 package vm
 
 import (
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/tracing"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/tracing"
+	"github.com/tenderly/net-bsc/log"
 )
 
 // SeedCAS20Activation plants the registries' account sentinels (BEP-702 3.16).

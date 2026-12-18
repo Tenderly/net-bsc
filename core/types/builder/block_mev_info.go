@@ -7,7 +7,7 @@
 package builder
 
 import (
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-bsc/common"
 )
 
 const blockMevInfoVersionOffset = common.HashLength - common.AddressLength - 1 // 11

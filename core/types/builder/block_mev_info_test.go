@@ -6,7 +6,7 @@ package builder
 import (
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-bsc/common"
 )
 
 func TestBlockMevInfoEncodeDecode(t *testing.T) {

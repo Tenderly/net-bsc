@@ -20,14 +20,14 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/trie/trienode"
-	"github.com/ethereum/go-ethereum/triedb/database"
-	"github.com/ethereum/go-ethereum/triedb/hashdb"
-	"github.com/ethereum/go-ethereum/triedb/pathdb"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/rawdb"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/trie/trienode"
+	"github.com/tenderly/net-bsc/triedb/database"
+	"github.com/tenderly/net-bsc/triedb/hashdb"
+	"github.com/tenderly/net-bsc/triedb/pathdb"
 )
 
 // Config defines all necessary options for database.

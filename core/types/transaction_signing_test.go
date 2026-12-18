@@ -22,11 +22,11 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/params/forks"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/params"
+	"github.com/tenderly/net-bsc/params/forks"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 func TestEIP155Signing(t *testing.T) {

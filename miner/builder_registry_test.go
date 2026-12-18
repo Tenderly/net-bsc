@@ -6,8 +6,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/miner/minerconfig"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/miner/minerconfig"
 )
 
 func TestBuilderAdmissionPolicy(t *testing.T) {

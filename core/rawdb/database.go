@@ -31,12 +31,12 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/ethdb/memorydb"
-	"github.com/ethereum/go-ethereum/internal/tablewriter"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/ethdb"
+	"github.com/tenderly/net-bsc/ethdb/memorydb"
+	"github.com/tenderly/net-bsc/internal/tablewriter"
+	"github.com/tenderly/net-bsc/log"
 	"golang.org/x/sync/errgroup"
 )
 

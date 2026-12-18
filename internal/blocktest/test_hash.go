@@ -26,8 +26,8 @@ import (
 	"bytes"
 	"hash"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto/keccak"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/crypto/keccak"
 )
 
 // testHasher is the helper tool for transaction/receipt list hashing.

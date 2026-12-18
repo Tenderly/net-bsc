@@ -13,9 +13,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	buildertypes "github.com/ethereum/go-ethereum/core/types/builder"
-	"github.com/ethereum/go-ethereum/miner/minerconfig"
+	"github.com/tenderly/net-bsc/common"
+	buildertypes "github.com/tenderly/net-bsc/core/types/builder"
+	"github.com/tenderly/net-bsc/miner/minerconfig"
 )
 
 // testInsertChainReason is a placeholder used by tests where the specific

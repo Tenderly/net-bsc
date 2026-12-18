@@ -21,10 +21,10 @@ import (
 	"sort"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/prque"
-	"github.com/ethereum/go-ethereum/eth/protocols/eth"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/prque"
+	"github.com/tenderly/net-bsc/eth/protocols/eth"
+	"github.com/tenderly/net-bsc/log"
 )
 
 // timeoutGracePeriod is the amount of time to allow for a peer to deliver a

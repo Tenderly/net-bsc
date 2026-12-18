@@ -19,7 +19,7 @@ package bintrie
 import (
 	"crypto/sha256"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-bsc/common"
 )
 
 // StemNode holds up to 256 values sharing a 31-byte stem.

@@ -22,8 +22,8 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/internal/version"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/internal/version"
 	"github.com/urfave/cli/v2"
 )
 

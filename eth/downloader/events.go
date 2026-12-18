@@ -17,8 +17,8 @@
 package downloader
 
 import (
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/eth/ethconfig"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/eth/ethconfig"
 )
 
 // SyncEventType represents the type of sync event

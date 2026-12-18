@@ -3,7 +3,7 @@ package vm
 import (
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-bsc/common"
 )
 
 // 0x64/0x65 are deprecated from Pasteur; 0x67 switches to a per-byte-priced variant.

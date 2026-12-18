@@ -20,8 +20,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/internal/flags"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/internal/flags"
+	"github.com/tenderly/net-bsc/log"
 	"github.com/grafana/pyroscope-go"
 	"github.com/urfave/cli/v2"
 )

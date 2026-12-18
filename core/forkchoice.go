@@ -23,11 +23,11 @@ import (
 	"math/big"
 	mrand "math/rand"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/consensus"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/consensus"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/params"
 )
 
 // ChainReader defines a small collection of methods needed to access the local

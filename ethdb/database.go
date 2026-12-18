@@ -22,7 +22,7 @@ import (
 	"errors"
 	"io"
 
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/params"
 )
 
 var (

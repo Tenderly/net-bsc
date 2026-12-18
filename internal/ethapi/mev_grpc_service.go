@@ -33,9 +33,9 @@ import (
 	"google.golang.org/grpc/status"
 	"google.golang.org/grpc/tap"
 
-	"github.com/ethereum/go-ethereum/core/types/builder/mevpb"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/core/types/builder/mevpb"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/params"
 )
 
 const (

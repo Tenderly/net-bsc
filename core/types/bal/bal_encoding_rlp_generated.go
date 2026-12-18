@@ -2,7 +2,7 @@
 
 package bal
 
-import "github.com/ethereum/go-ethereum/rlp"
+import "github.com/tenderly/net-bsc/rlp"
 import "github.com/holiman/uint256"
 import "io"
 

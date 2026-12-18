@@ -28,9 +28,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/cmd/evm/internal/t8ntool"
-	"github.com/ethereum/go-ethereum/internal/cmdtest"
-	"github.com/ethereum/go-ethereum/internal/reexec"
+	"github.com/tenderly/net-bsc/cmd/evm/internal/t8ntool"
+	"github.com/tenderly/net-bsc/internal/cmdtest"
+	"github.com/tenderly/net-bsc/internal/reexec"
 )
 
 func TestMain(m *testing.M) {

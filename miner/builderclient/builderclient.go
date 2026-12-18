@@ -3,8 +3,8 @@ package builderclient
 import (
 	"context"
 
-	buildertypes "github.com/ethereum/go-ethereum/core/types/builder"
-	"github.com/ethereum/go-ethereum/rpc"
+	buildertypes "github.com/tenderly/net-bsc/core/types/builder"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 // Client defines typed wrappers for the Ethereum RPC API.

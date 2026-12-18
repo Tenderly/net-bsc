@@ -5,9 +5,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/vm"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core/vm"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 // cas20BatchLimit bounds one eth_getCAS20TokenInfoBatch request.

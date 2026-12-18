@@ -22,8 +22,8 @@ import (
 	"io"
 	"iter"
 
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 //TODO(Nathan): delete this file once eth/68 dropped

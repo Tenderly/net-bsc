@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/metrics"
+	"github.com/tenderly/net-bsc/metrics"
 )
 
 func TestCollectRuntimeMetrics(t *testing.T) {

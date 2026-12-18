@@ -24,10 +24,10 @@ import (
 	"slices"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/lru"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/common/lru"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/rpc"
 	"github.com/urfave/cli/v2"
 )
 

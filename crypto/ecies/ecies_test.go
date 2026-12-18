@@ -39,7 +39,7 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/crypto"
+	"github.com/tenderly/net-bsc/crypto"
 )
 
 func TestKDF(t *testing.T) {

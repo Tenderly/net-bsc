@@ -1,7 +1,7 @@
 package bsc
 
 import (
-	"github.com/ethereum/go-ethereum/p2p"
+	"github.com/tenderly/net-bsc/p2p"
 )
 
 // SendBscCap sends the bsc capability message to the peer asynchronously.

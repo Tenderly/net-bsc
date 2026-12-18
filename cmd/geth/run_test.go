@@ -23,9 +23,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/internal/cmdtest"
-	"github.com/ethereum/go-ethereum/internal/reexec"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc/internal/cmdtest"
+	"github.com/tenderly/net-bsc/internal/reexec"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 type testgeth struct {

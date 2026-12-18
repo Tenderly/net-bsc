@@ -25,8 +25,8 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/internal/download"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/internal/download"
 )
 
 type GoToolchain struct {

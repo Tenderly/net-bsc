@@ -34,10 +34,10 @@ import (
 	"net"
 	"time"
 
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/crypto/ecies"
-	"github.com/ethereum/go-ethereum/crypto/keccak"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/crypto/ecies"
+	"github.com/tenderly/net-bsc/crypto/keccak"
+	"github.com/tenderly/net-bsc/rlp"
 	"github.com/golang/snappy"
 )
 

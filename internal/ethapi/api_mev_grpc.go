@@ -27,12 +27,12 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/ethereum/go-ethereum/common"
-	buildertypes "github.com/ethereum/go-ethereum/core/types/builder"
-	"github.com/ethereum/go-ethereum/core/types/builder/mevpb"
-	"github.com/ethereum/go-ethereum/metrics"
-	"github.com/ethereum/go-ethereum/rlp"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc/common"
+	buildertypes "github.com/tenderly/net-bsc/core/types/builder"
+	"github.com/tenderly/net-bsc/core/types/builder/mevpb"
+	"github.com/tenderly/net-bsc/metrics"
+	"github.com/tenderly/net-bsc/rlp"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 const (

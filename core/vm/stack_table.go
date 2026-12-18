@@ -17,7 +17,7 @@
 package vm
 
 import (
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/params"
 )
 
 func minSwapStack(n int) int {

@@ -3,7 +3,7 @@ package vm
 import (
 	"github.com/cloudflare/circl/sign/mldsa/mldsa65"
 	"github.com/cloudflare/circl/sign/slhdsa"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/params"
 )
 
 const (

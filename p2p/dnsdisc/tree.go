@@ -27,11 +27,11 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/crypto/keccak"
-	"github.com/ethereum/go-ethereum/p2p/enode"
-	"github.com/ethereum/go-ethereum/p2p/enr"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/crypto/keccak"
+	"github.com/tenderly/net-bsc/p2p/enode"
+	"github.com/tenderly/net-bsc/p2p/enr"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 // Tree is a merkle tree of node records.

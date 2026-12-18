@@ -1,8 +1,8 @@
 package vm
 
 import (
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/params"
 )
 
 // Every charge mirrors an existing EVM cost function, so nothing a CAS20 call does

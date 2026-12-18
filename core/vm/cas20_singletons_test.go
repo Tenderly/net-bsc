@@ -3,7 +3,7 @@ package vm
 import (
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-bsc/common"
 )
 
 // Consensus constants (BEP-702 3.1); every other test reaches them through the variables.

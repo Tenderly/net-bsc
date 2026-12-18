@@ -19,7 +19,7 @@ package bal
 import (
 	"maps"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-bsc/common"
 )
 
 // StorageAccessList represents a set of storage slots accessed within an account.

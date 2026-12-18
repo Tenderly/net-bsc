@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/p2p"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/p2p"
 )
 
 type Request struct {

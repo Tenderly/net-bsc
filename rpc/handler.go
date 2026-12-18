@@ -28,11 +28,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common/gopool"
-	"github.com/ethereum/go-ethereum/metrics"
+	"github.com/tenderly/net-bsc/common/gopool"
+	"github.com/tenderly/net-bsc/metrics"
 
-	"github.com/ethereum/go-ethereum/internal/telemetry"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-bsc/internal/telemetry"
+	"github.com/tenderly/net-bsc/log"
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/trace"
 )

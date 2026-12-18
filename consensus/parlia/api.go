@@ -17,10 +17,10 @@
 package parlia
 
 import (
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/consensus"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/consensus"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/rpc"
 )
 
 // API is a user facing RPC API to allow query snapshot and validators

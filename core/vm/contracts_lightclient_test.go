@@ -7,15 +7,15 @@ import (
 
 	"github.com/cometbft/cometbft/types"
 	"github.com/cosmos/iavl"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/params"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"github.com/tendermint/tendermint/crypto/merkle"
 	cmn "github.com/tendermint/tendermint/libs/common"
 
-	v1 "github.com/ethereum/go-ethereum/core/vm/lightclient/v1"
-	v2 "github.com/ethereum/go-ethereum/core/vm/lightclient/v2"
+	v1 "github.com/tenderly/net-bsc/core/vm/lightclient/v1"
+	v2 "github.com/tenderly/net-bsc/core/vm/lightclient/v2"
 )
 
 const (

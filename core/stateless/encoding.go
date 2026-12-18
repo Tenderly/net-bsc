@@ -20,9 +20,9 @@ import (
 	"errors"
 	"io"
 
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/common/hexutil"
+	"github.com/tenderly/net-bsc/core/types"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 // ToExtWitness converts our internal witness representation to the consensus one.

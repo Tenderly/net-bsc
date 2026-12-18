@@ -23,8 +23,8 @@ import (
 	"testing"
 
 	"github.com/davecgh/go-spew/spew"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/crypto"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 // EIP-8 test vectors.

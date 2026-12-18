@@ -25,11 +25,11 @@ import (
 	"path/filepath"
 	"sync"
 
-	"github.com/ethereum/go-ethereum/common/lru"
-	"github.com/ethereum/go-ethereum/internal/era"
-	"github.com/ethereum/go-ethereum/internal/era/onedb"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-bsc/common/lru"
+	"github.com/tenderly/net-bsc/internal/era"
+	"github.com/tenderly/net-bsc/internal/era/onedb"
+	"github.com/tenderly/net-bsc/log"
+	"github.com/tenderly/net-bsc/rlp"
 )
 
 const openFileLimit = 64

@@ -23,7 +23,7 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/eth/ethconfig"
+	"github.com/tenderly/net-bsc/eth/ethconfig"
 )
 
 var customGenesisTests = []struct {

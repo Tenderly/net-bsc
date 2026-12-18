@@ -5,14 +5,14 @@ package ethconfig
 import (
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/history"
-	"github.com/ethereum/go-ethereum/core/txpool/blobpool"
-	"github.com/ethereum/go-ethereum/core/txpool/legacypool"
-	"github.com/ethereum/go-ethereum/eth/gasprice"
-	"github.com/ethereum/go-ethereum/miner/minerconfig"
-	"github.com/ethereum/go-ethereum/p2p/enode"
+	"github.com/tenderly/net-bsc/common"
+	"github.com/tenderly/net-bsc/core"
+	"github.com/tenderly/net-bsc/core/history"
+	"github.com/tenderly/net-bsc/core/txpool/blobpool"
+	"github.com/tenderly/net-bsc/core/txpool/legacypool"
+	"github.com/tenderly/net-bsc/eth/gasprice"
+	"github.com/tenderly/net-bsc/miner/minerconfig"
+	"github.com/tenderly/net-bsc/p2p/enode"
 )
 
 // MarshalTOML marshals as TOML.
